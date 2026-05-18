@@ -1,4 +1,4 @@
-# Welcome to the **PyJammer **wiki!
+# Welcome to the PyJammer wiki!
 
 Create progressions simply
 Just type
