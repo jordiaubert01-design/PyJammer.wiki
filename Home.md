@@ -41,3 +41,4 @@ Available INSTRUMENTS:
 For more complete call with all options, type
 `jammer.play_progression(progression, pattern="swing", instrument='piano', bass_line='none', arpeggio=True, silence_drums=True)`
 
+> quote
