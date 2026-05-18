@@ -23,9 +23,9 @@ You can transpose with
 `jammer.set_transpose(semitones)`
 
 Available Drum PATTERNS:
-*      'standard'
-*      'swing'
-*      'disco'
+*      standard
+*      swing
+*      disco
 
 Available INSTRUMENTS:
 *         'piano'
