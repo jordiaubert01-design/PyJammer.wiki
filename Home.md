@@ -3,11 +3,10 @@
 Create progressions simply
 Just type
 
-`import PyJammer as pj
-jammer = pj.PyJammer()
-jammer.play_progression(""Am7|Am7|Am7|Am7|Dm7|Dm7|Am7|Am7")
-jammer.close()
-`
+`import PyJammer as pj`
+`jammer = pj.PyJammer()`
+`jammer.play_progression(""Am7|Am7|Am7|Am7|Dm7|Dm7|Am7|Am7")`
+`jammer.close()`
 and you're done! 
 
 To set bpm, use `jammer.set_bpm(115)`
