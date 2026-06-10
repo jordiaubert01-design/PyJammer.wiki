@@ -2,11 +2,17 @@
 
 Create progressions simply
 Just type
+
 <code>
+
 import PyJammer as pj`
+
 jammer = pj.PyJammer()`
+
 jammer.play_progression(""Am7|Am7|Am7|Am7|Dm7|Dm7|Am7|Am7")`
+
 jammer.close()`
+
 </code>
 
 and you're done! 
