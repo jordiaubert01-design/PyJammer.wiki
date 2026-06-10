@@ -3,7 +3,7 @@
 Create progressions simply
 Just type
 
-<code>
+<pre>
 
 import PyJammer as pj`
 
@@ -13,7 +13,7 @@ jammer.play_progression(""Am7|Am7|Am7|Am7|Dm7|Dm7|Am7|Am7")`
 
 jammer.close()`
 
-</code>
+</pre>
 
 and you're done! 
 
