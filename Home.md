@@ -23,20 +23,20 @@ You can transpose with
 `jammer.set_transpose(semitones)`
 
 Available Drum PATTERNS:
-*      standard
-*      swing
-*      disco
+* standard
+* swing
+* disco
 
 Available INSTRUMENTS:
-*         'piano'
-*         'guitar'
-*         'electric_guitar'
-*         'bass'
-*         'synth_pad'
-*         'strings'
-*         'choir'
-*         'organ'
-*         'church_organ'
+* 'piano'
+* 'guitar'
+* 'electric_guitar'
+* 'bass'
+* 'synth_pad'
+* 'strings'
+* 'choir'
+* 'organ'
+* 'church_organ'
 
 For more complete call with all options, type
 
