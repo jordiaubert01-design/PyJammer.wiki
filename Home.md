@@ -1,3 +1,4 @@
+![alt](https://github.com/jordiaubert01-design/PyJammer/blob/main/PyJammer_logo.png)
 ## Welcome to the PyJammer wiki!
 
 Create progressions simply
