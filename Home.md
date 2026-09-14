@@ -45,3 +45,9 @@ For more complete call with all options, type
 jammer.play_progression(progression, pattern="swing", instrument='piano', bass_line='none', arpeggio=True, silence_drums=True)
 </pre>
 
+
+### Installation and execution
+
+1. Install Python on your OS ([text](www.python.org))
+2. Instal PyGame `pip install pygame`
+3. Run any song e.g. `'python all_of_me.py`
