@@ -45,7 +45,7 @@ For more complete call with all options, type
 jammer.play_progression(progression, pattern="swing", instrument='piano', bass_line='none', arpeggio=True, silence_drums=True)
 </pre>
 
-See the following demo in YouTube [Video](https://youtu.be/Rmjo-Tv6TZ0)
+See the following demo in [YouTube Video](https://youtu.be/Rmjo-Tv6TZ0)
 
 ## drumbox.py
 
@@ -65,6 +65,9 @@ These are the accepted keys to dynamically change the loop:
 >   [M]        : Toggle Minor Chord
 
 >   [ESC]      : Quit
+
+
+Watch the following [YouTube Video](https://youtu.be/ecvHAaHMO5s) to see it running
 
 
 
