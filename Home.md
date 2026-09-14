@@ -73,6 +73,6 @@ Watch the following [YouTube Video](https://youtu.be/ecvHAaHMO5s) to see it runn
 
 ## Installation and execution
 
-1. Install Python on your OS ([text](www.python.org))
+1. Install ([Python](www.python.org)) on your OS 
 2. Instal PyGame `pip install pygame`
 3. Run any song e.g. `'python all_of_me.py`
