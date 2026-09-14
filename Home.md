@@ -27,6 +27,7 @@ Available Drum PATTERNS:
 * standard
 * swing
 * disco
+* etc.
 
 Available INSTRUMENTS:
 * 'piano'
