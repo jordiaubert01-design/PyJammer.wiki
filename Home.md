@@ -25,8 +25,12 @@ You can transpose with
 
 Available Drum PATTERNS:
 * standard
+* rock
 * swing
 * disco
+* blues
+* walz
+* ballad
 * etc.
 
 Available INSTRUMENTS:
