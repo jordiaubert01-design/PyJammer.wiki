@@ -47,8 +47,28 @@ jammer.play_progression(progression, pattern="swing", instrument='piano', bass_l
 
 See the following demo in YouTube [Video](https://youtu.be/Rmjo-Tv6TZ0)
 
+## drumbox.py
 
-### Installation and execution
+drumbox.py is a companion tool that just plays a typed chord with pre-selected pattern and bass style
+These are the accepted keys to dynamically change the loop:
+
+> === INTERACTIVE JAMMER CONTROLS ===
+
+>   [+] / [-]  : Change BPM
+
+>   [UP] / [DOWN] : Change Drum Pattern
+
+>   [LEFT] / [RIGHT] : Change Bass Style
+
+>   [A] / [B] : Change Chord
+
+>   [M]        : Toggle Minor Chord
+
+>   [ESC]      : Quit
+
+
+
+## Installation and execution
 
 1. Install Python on your OS ([text](www.python.org))
 2. Instal PyGame `pip install pygame`
